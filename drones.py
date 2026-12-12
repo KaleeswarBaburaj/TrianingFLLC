@@ -12,5 +12,5 @@ def run(robot):
     # robot.gyro_turn(90)
     robot.run_left_attachment(360,500,False)
     robot.run_right_attachment(360,100, False)
-    robot.stop_at_black_line(black_threshold=25)
+    #robot.stop_at_black_line(black_threshold=25)
     
