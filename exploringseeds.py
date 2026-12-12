@@ -3,7 +3,9 @@
 def run(robot):
     #robot.move_robot(200,200,150)
     robot.reset_heading()
+    #Move 50 towards the es
     robot.gyro_straight(50, speed=500)
+    print("Turn at 45 before fetching the seeds")
     robot.gyro_turn(45)
     robot.gyro_straight(500, speed = 500)
     robot.run_left_attachment(360,500,False)
